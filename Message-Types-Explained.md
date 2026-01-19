@@ -24,7 +24,7 @@ These messages will also update to reflect their latest changes.
 
 Due to Reddits guidelines on deletions any posts or comments that are deleted will be marked as such in discord. This process will remove previously shown information, like the message body and or author.
 
-### Summary:
+### Summary
 | Public Post Feed | Normal Post Feed |
 |--|--|
 | Will not show any moderation information | Will update to show the last action |
