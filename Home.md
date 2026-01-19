@@ -1,4 +1,4 @@
-### Discord Bridge
+# Discord Bridge
 
 ***
 
