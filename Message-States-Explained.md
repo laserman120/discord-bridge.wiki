@@ -1,9 +1,13 @@
+## State explanation
 Each message sent by Discord Bridge has a certain state.
+
+A state represents the current state of an item on reddit, for example removed, approved or deleted. If the item on reddit is removed, the state of the discord message will change with it.
 
 This page will go over each state, explain what they mean as well as when they will occur.
 
 An "Item" is anything that can have a state, meaning it can be a post, comment, modmail or similar.
 
+## Default Message States
 | **State Name**  | **Appearance Information** | **Additional Information** |
 | ------------- | ------------- | ------------- |
 | Live  | Occurs on posts on which no moderatory action was taken | This is generally the default state an item is in |
@@ -14,6 +18,7 @@ An "Item" is anything that can have a state, meaning it can be a post, comment, 
 | Awaiting Review | Occurs when an item is filtered automatically | This generally occurs due to automod filtering an item for review |
 | Unhandled Report | Occurs when an item is reported for any reason | This can occur due to automatic or manual reports on an item|
 
+## Mod Mail States
 |  | **Mod Mail Exclusive States** |  |
 | ------------- | ------------- | ------------- |
 | New Mod Mail | This state will be used for **new** modmail conversations | If the user is replying to an older conversation the New Reply state will be used |
