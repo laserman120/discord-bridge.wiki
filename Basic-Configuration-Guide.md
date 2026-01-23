@@ -7,6 +7,9 @@
 	- Role: `<@&ROLE__ID>`
 
 - **Any feature will only become active once a valid Discord webhook URL is provided for that feed type.**
+
+- **It is highly recommended to check out [Post Feeds Explained](https://github.com/laserman120/discord-bridge/wiki/Post-Feeds-Explained) before enabling a feed.**
+
 - Pingable notification messages are **optional** and can be left empty if not desired.
 
 	![Basic Setup Example](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/Settings.png)
