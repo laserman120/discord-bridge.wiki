@@ -2,7 +2,7 @@
 
 Discord Bridge features several types of post feeds, each can be enabled or disabled depending on your needs.
 
-A post feed becomes enabled when a valid discord webhook url is set for that feed.
+**A post feed becomes enabled when a valid discord webhook url is set for that feed.**
 
 Some feeds have additional configurations which can be used to further customize them.
 
@@ -11,11 +11,11 @@ Below you can find information on each feed, their configurations and more detai
 
 ## Public New Post Feed
 
-- This feed is designed to be used in public discord servers.
+- This feed is designed to be used in **public discord servers**.
 - Posts that are no longer public (removed, deleted, filtered) will have their messages **deleted**.
 - Posts that were automatically filtered or removed will **not** show up in this feed at all.
 - If a post becomes approved after being filtered or removed at any point, it will be **resent**.
-- Public messages will never show any information regarding moderation.
+- Public messages will **never show any information regarding moderation**.
 
 ![Public Message Example](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/NewPostPublic.png)
 	
@@ -52,6 +52,11 @@ Below you can find information on each feed, their configurations and more detai
 	
 	- If you have an app that is capable of performing removals and you want to have those removals marked as automatic, you can simply add the app's username to the list.
 
+	- You can also set moderator removals to ignored. This can be useful if you only want a notification for automatic removals. 
+
+	- The setting "Custom authors which removals will be ignored" can be used to ignore specific authors.
+		- For example if you use a bot to automatically send messages you can set that bot to be ignored. If a moderator later on removes a comment or post by that bot, it will not create a notification.
+
 	- Notes regarding Admin Removals:
 		- Admin removals are removals performed by reddit administrators, usually for rule violations of reddit itself.
 		- These will only create a new message if the post/comment was not already removed by a moderator or automatically.
@@ -78,6 +83,11 @@ Below you can find information on each feed, their configurations and more detai
 | :---: | :---: |
 | ![New Mod Mail](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/ModMailNew.png) | ![Replied by a moderator](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/ModMailReply.png) |
 
+- The pingable message will only be sent when a new message is created, not when a message is updated.
+
+- You can set users which modmail messages will be ignored. 
+	- This can be used to ignore bots that use modmail to perform specific actions.
+
 ## Mod Log Feed
 
 - This feed will notify you of any ModLog actions that occur in your subreddit.
@@ -99,6 +109,8 @@ Below you can find information on each feed, their configurations and more detai
 - This feed will notify you of any item that has been moved into the Moderation Queue
 	- If an item is removed from the Mod Queue as it has been handled the corresponding message will be deleted shortly after.
 	- This system is intended as a one look solution to check the mod queue.
+
+- The pingable message can be adjusted for removed items or reported items.
 
 ## Flair Watching Feed
 
