@@ -121,6 +121,9 @@ Below you can find information on each feed, their configurations and more detai
 	- If the author of the post would delete it, it would also be removed from the mod queue feed.
 ![Report Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Report.png)
 
+- What should i do if a message is not automatically deleted for some reason?
+	- While you can delete them manually, the system will perform a safety check after some time.
+	- If an item is no longer in the mod queue, but the message is still present, it will be deleted.
 
 ## Flair Watching Feed
 
