@@ -24,10 +24,14 @@ These messages will also update to reflect their latest changes.
 
 Due to Reddits guidelines on deletions any posts or comments that are deleted will be marked as such in discord. This process will remove previously shown information, like the message body and or author.
 
-### Summary
+## Summary
 | Public Post Feed | Normal Post Feed |
 |--|--|
 | Will not show any moderation information | Will update to show the last action |
 | Will be deleted if the post is removed | Will update to show the removal |
 | Can hide information for Spoiler or NSFW posts | Will always show all post data |
 | Will be deleted on post deletion | Will update to show deletion |
+
+| Public Post Feed Example | Normal Post Feed Example |
+|--|--|
+| ![](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Public.png) | ![](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Private.png) |
