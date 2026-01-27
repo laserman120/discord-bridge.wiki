@@ -20,7 +20,7 @@ Below you can find information on each feed, their configurations and more detai
 ![Public Message Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Public.png)
 	
 - To protect your discord community from potential spoilers or nsfw content you can configure how these cases should be handled.
-![Public Message Settings](https://raw.githubusercontent.com/laserman120/discord-bridge/f1bd36a62e3560c34831008d496eeefaf1f63d5c/assets/PublicPostSettings.png)
+![Public Message Settings](https://github.com/laserman120/discord-bridge/blob/main/assets/Settings_Public_Message_Configuration.png)
 - For each case you can select if the image should be shown or hidden, as well as the content body, which is the text part of a post.
 
 ## New Post Feed
