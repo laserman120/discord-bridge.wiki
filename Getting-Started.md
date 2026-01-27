@@ -1,3 +1,9 @@
+# Installing the APP in your Subreddit
+
+- To add an App to a subreddit you need to be a moderator with sufficient permissions.
+- You can then add the app by going to the [App Page](https://developers.reddit.com/apps/discord-bridge) and pressing "Add to community"
+- This will install it in the selected Subreddit and will open the App settings shortly after.
+
 # Basic Configuration
 
 - To learn how to create a webhook URL, check out the official [Intro to Webhooks (Discord Support)](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
