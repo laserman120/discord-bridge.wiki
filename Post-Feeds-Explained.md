@@ -52,8 +52,7 @@ Below you can find information on each feed, their configurations and more detai
 - You can select which type of automated user is marked as "Automatic". So if you trust a removal by certain bots you can have them marked as moderator removals instead of automatic.
 	- If you have an app that is capable of performing removals and you want to have those removals marked as automatic, you can simply add the app's username to the list.
 
-![Removal User Selector](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/SettingsAutomaticUsers.png)
-	
+![Removal User Selector](https://github.com/laserman120/discord-bridge/blob/main/assets/Settings_Removal_Automatic.png)
 	
 
 - You can also set moderator removals to ignored. This can be useful if you only want a notification for automatic removals. 
@@ -97,7 +96,7 @@ Below you can find information on each feed, their configurations and more detai
 - This feed will notify you of any ModLog actions that occur in your subreddit.
 	- You can select which ModLog actions will trigger a notification, allowing you to mute less relevant actions.
 
-	![Mod Log Selector](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/SettingsModLogSelector.png)
+	![Mod Log Selector](https://github.com/laserman120/discord-bridge/blob/main/assets/Settings_ModLog.png)
 		
 	- You can use the custom modlog message system to specify specific messages when specific mod actions occur.
 	- For flexibility this is a json strcture, but you can use pings the same way as in other notification messages.
