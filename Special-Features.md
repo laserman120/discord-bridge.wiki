@@ -1,3 +1,10 @@
+## App Notification System
+- This system can give you alerts about important information or updates regarding the app itself.
+	- You can seperately select if you want to recieve update notifications and or news notifications.
+	- The Mod Mail feed will by default also show update or news notifications. This can be toggled in the settings.
+
+**It is generally recommended to keep these on as a reminder to update the app.**
+
 ## Mod Abuse Warning System
 - This system will trigger a notification if a moderator performs **too many actions in a set period of time**.
 	- You can configure the amount of actions, the time period, as well as the types of actions that should be monitored.
