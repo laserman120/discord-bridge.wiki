@@ -74,7 +74,7 @@ Below you can find information on each feed, their configurations and more detai
 	- If the reported item is later removed or deleted, the message will update to reflect that change.
 	- Each report will generate its own message, so multiple reports on the same item will create multiple notifications.
 
-![Report Example](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/NewPostReport.png)
+![Report Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Report.png)
 
 ## Mod Mail Feed
 
@@ -85,7 +85,7 @@ Below you can find information on each feed, their configurations and more detai
 	
 | New Mod Mail Notification | The same notification after a moderator replied |
 | :---: | :---: |
-| ![New Mod Mail](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/ModMailNew.png) | ![Replied by a moderator](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/ModMailReply.png) |
+| ![New Mod Mail](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_ModMail.png) | ![Replied by a moderator](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_ModMail_Replied.png) |
 
 - The pingable message will only be sent when a new message is created, not when a message is updated.
 
@@ -115,6 +115,12 @@ Below you can find information on each feed, their configurations and more detai
 	- This system is intended as a one look solution to check the mod queue.
 
 - The pingable message can be seperately changed for reports and removals.
+
+- For Example:
+	- If this report below would be approved or removed by a moderator, it would be deleted.
+	- If the author of the post would delete it, it would also be removed from the mod queue feed.
+![Report Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Report.png)
+
 
 ## Flair Watching Feed
 
