@@ -1,4 +1,4 @@
-# Installing the APP in your Subreddit
+# Installing the App in your Subreddit
 
 - To add an App to a subreddit you need to be a moderator with sufficient permissions.
 - You can then add the app by going to the [App Page](https://developers.reddit.com/apps/discord-bridge) and pressing "Add to community"
