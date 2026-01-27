@@ -17,7 +17,7 @@ Below you can find information on each feed, their configurations and more detai
 - If a post becomes approved after being filtered or removed at any point, it will be **resent**.
 - Public messages will **never show any information regarding moderation**.
 
-![Public Message Example](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/NewPostPublic.png)
+![Public Message Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Public.png)
 	
 - To protect your discord community from potential spoilers or nsfw content you can configure how these cases should be handled.
 ![Public Message Settings](https://raw.githubusercontent.com/laserman120/discord-bridge/f1bd36a62e3560c34831008d496eeefaf1f63d5c/assets/PublicPostSettings.png)
@@ -31,6 +31,8 @@ Below you can find information on each feed, their configurations and more detai
 	- It also contains moderatory information, including last action performed on that item, who performed that action and any removal reason provided if one exists.
 	- This feed is ideal for keeping track of all new posts and their current state.
 
+![Private Message Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Private.png)
+
 ## Removal Feed
 
 - This feed will notify you of any removals that occur in your subreddit.
@@ -42,26 +44,28 @@ Below you can find information on each feed, their configurations and more detai
 	- It will specify the type of removal (Moderator, AutoModerator, Admin) as well as who performed the removal and any reason provided.
 	- If a removal is later reversed (approved) the message will update to reflect that change.
 	- Depending on which type of removal occured the message color as well as the pingable notification text will be chosen accordingly.
-	- This is an example for a post removed due to the Reputation Filter, as reddit is selected to be treated as automatic it will have its color and message set accordingly.
 
-	![Removal Example](https://raw.githubusercontent.com/laserman120/discord-bridge/refs/heads/main/assets/PortAutoRemovalReputationMasked.png)
+- This is an example for a post removed due to the Reputation Filter, as reddit is selected to be treated as automatic it will have its color and message set accordingly.
+
+![Removal Example](https://raw.githubusercontent.com/laserman120/discord-bridge/refs/heads/main/assets/PortAutoRemovalReputationMasked.png)
 		
-	- You can select which type of automated user is marked as "Automatic". So if you trust a removal by certain bots you can have them marked as moderator removals instead of automatic.
-
-	![Removal User Selector](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/SettingsAutomaticUsers.png)
-	
+- You can select which type of automated user is marked as "Automatic". So if you trust a removal by certain bots you can have them marked as moderator removals instead of automatic.
 	- If you have an app that is capable of performing removals and you want to have those removals marked as automatic, you can simply add the app's username to the list.
 
-	- You can also set moderator removals to ignored. This can be useful if you only want a notification for automatic removals. 
+![Removal User Selector](https://raw.githubusercontent.com/laserman120/discord-bridge/7911dd9c27a6d9ef20fcf38abfcb6830af0aeb52/assets/SettingsAutomaticUsers.png)
+	
+	
 
-	- The setting "Custom authors which removals will be ignored" can be used to ignore specific authors.
+- You can also set moderator removals to ignored. This can be useful if you only want a notification for automatic removals. 
+
+- The setting "Custom authors which removals will be ignored" can be used to ignore specific authors.
 		- For example if you use a bot to automatically send messages you can set that bot to be ignored. If a moderator later on removes a comment or post by that bot, it will not create a notification.
 
-	- Notes regarding Admin Removals:
-		- Admin removals are removals performed by reddit administrators, usually for rule violations of reddit itself.
-		- These will only create a new message if the post/comment was not already removed by a moderator or automatically.
-		- If a post/comment is already removed by a moderator or automatically, and then later removed by an admin, the message will update to reflect the admin removal instead of creating a new message.
-		- This behavior is different from apps like AdminTattler, which will always show you that an admin removal occured, even if the post/comment was already removed.
+- Notes regarding Admin Removals:
+	- Admin removals are removals performed by reddit administrators, usually for rule violations of reddit itself.
+	- These will only create a new message if the post/comment was not already removed by a moderator or automatically.
+	- If a post/comment is already removed by a moderator or automatically, and then later removed by an admin, the message will update to reflect the admin removal instead of creating a new message.
+	- This behavior is different from apps like AdminTattler, which will always show you that an admin removal occured, even if the post/comment was already removed.
 
 ## Report Feed
 
@@ -110,7 +114,7 @@ Below you can find information on each feed, their configurations and more detai
 	- If an item is removed from the Mod Queue as it has been handled the corresponding message will be deleted shortly after.
 	- This system is intended as a one look solution to check the mod queue.
 
-- The pingable message can be adjusted for removed items or reported items.
+- The pingable message can be seperately changed for reports and removals.
 
 ## Flair Watching Feed
 
