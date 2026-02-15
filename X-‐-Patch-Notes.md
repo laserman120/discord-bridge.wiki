@@ -1,0 +1,70 @@
+- v0.0.63
+  - Complete rework of the message system, to improve visibility and maintainability.
+	- This should generally also allow more customization as well as more fields.
+	- The title hyperlink was replaced with dedicated buttons
+  - Added Update and News notification systems.
+	- These will create a new modmail conversation to notify users of new update or general news regarding the app
+	- These can be disabled in the settings if desired.
+  - Added new ModQueue stream, which will mirror the mod queue of your subreddit.
+	- Unlike the other streams, items that have been handled will be completely deleted from the discord channel.
+  - Improved Mod Mail handling, which will now update to show messages sent back to back
+	- This has a character limit to avoid hitting discords size constraints.
+  - Added settings to further adjust how public messages are displayed.
+  - Added setting to add an additional button to open a user profile with Arctic-Shifts User Info.
+  - Added a setting to remove the author button.
+  - Added setting to ignore specific authors of modmails, useful for bot messages that are less important.
+  - Added setting to ignore moderator removals in the removal stream.
+  - Added setting to ignore removals of specific authors. (For example when a comment by AutoModerator is removed by a moderator)
+  - Fixed message data not updating if the author changes a post to or from spoiler or nsfw.
+  - Fixed message data not updating if the author changes a post flair. 
+  - Fixed messages not updating correctly in certain situations if the action was performed too quickly after automatic removal.
+- v0.0.50
+  - Reduced reddit api usage
+  - Fixed an issue that could lead to missed deletions
+- v0.0.48
+  - Removed Anti-Evil Ops from the list of automatic removal users. These can never be marked as automatic as these are admin removals.
+  - Reworked admin removals to now pull from a static list instead of checking for actions by non moderator accounts.
+	- This should help avoid false positives. If you want a reliable notification for admin removals use an app like AdminTattler.
+  - Potential fix for certain removals not creating a notification
+- v0.0.37
+  - Fixed an issue which lead to certain removals not creating notifications.
+  - Fixed an issue that lead to certain reports appearing twice.
+- v0.0.30
+  - Added Queue system to hopefully avoid rate limiting as well as issues with the order of execution.
+  - Adjusted execution timing to improve stability.
+  - Fixed issue with incorrect removal reason being shown.
+  - Added more options for automatic removals.
+  - Minor fix for mod watching and flair watching not updating correctly upon deletion.
+  - Updated Devvit
+- v0.0.26
+  - Fixed an issue which lead to removal reasons not showing up correctly in certain situations.
+  - Added custom user entry field for marking additional apps for automatic removals
+- v0.0.25
+  - Added caching for certain reddit data to improve performance.
+  - Added customizable messages for mod log messages.
+  - Added Moderator Abuse warning system.
+  - Added Moderator Watching system.
+  - Added content warning configurations for public new post feed.
+  - Added content warning information to messages.
+  - Improved mod mail archival handling.
+  - Added update system to update messages when necessary.
+	- this includes body updates by the author
+	- as well as changes if flair or content warnings
+- v0.0.23
+  - Hotfix due to an issue with deletions .
+- v0.0.21
+  - Added Flair Watching feature.
+  - Minor fixes and improvements.
+  - Updated dependencies.
+- v0.0.16
+  - Added an additional delay during old message removal to prevent rate limiting on discords end.
+  - Added support for crossposts, now displaying if a post is a crosspost and from which subreddit, as well as linking to the original post.
+	- It will now also fetch the post body from the original post.
+  - Removed the "No Body" text in cases without a message body attached.
+  - Hotfix for reports not sending notifications when reported by AutoModerator.
+  - Fixed edge case in which a removed comment would be marked as Administrator removal incorrectly.
+  - Fixed edge case in which report reasons were not shown correctly in certain situations.
+  - Fixed an issue which lead the comment removals showing no moderator name.
+  - Fixed issue in which a removed post/comment would be marked as Admin removal if the bot user was deselected from automatic removals.
+- v0.0.14
+  -	Initial Release.
