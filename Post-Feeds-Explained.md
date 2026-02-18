@@ -37,10 +37,11 @@ Below you can find information on each feed, their configurations and more detai
 
 - This feed will notify you of any removals that occur in your subreddit.
 - Removal Types
-	- There are 3 different removal types, each with their own pingable notification field:
+	- There are 4 different removal types, each with their own pingable notification field:
 		- Moderator Removal
 		- Automatic Removal (AutoModerator)
 		- Admin Removal (Similar to AdminTattler)
+		- Silent Removals
 	- It will specify the type of removal (Moderator, AutoModerator, Admin) as well as who performed the removal and any reason provided.
 	- If a removal is later reversed (approved) the message will update to reflect that change.
 	- Depending on which type of removal occured the message color as well as the pingable notification text will be chosen accordingly.
@@ -65,6 +66,11 @@ Below you can find information on each feed, their configurations and more detai
 	- These will only create a new message if the post/comment was not already removed by a moderator or automatically.
 	- If a post/comment is already removed by a moderator or automatically, and then later removed by an admin, the message will update to reflect the admin removal instead of creating a new message.
 	- This behavior is different from apps like AdminTattler, which will always show you that an admin removal occured, even if the post/comment was already removed.
+
+- Notes regarding Silent Removals:
+	- Silent removals can occur for various reasons, but are more commonly due to the account of the author being banned or shadow banned.
+	- These removals do **not** create a ModLog entry or enter the ModQueue.
+	- You can disable removal notifications for these, but the system will always scan for them.
 
 ## Report Feed
 
