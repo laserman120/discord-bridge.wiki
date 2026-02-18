@@ -15,3 +15,8 @@
 
 - Example:
 	- With the configuration set to 20 actions in 10 minutes it would trigger a message if a moderator performs **over** 20 actions in a timespan of 10 minutes.
+
+## Respecting Deletions
+- This App will always try to respect deletions. All information that is lost when a post or comment is deleted will also be removed from any messages linked to that item.
+- Public messages linked to the item will be deleted instead of updated.
+- **Due to discord limitations for how long messages can be updated all messages will be deleted after 13 days**
