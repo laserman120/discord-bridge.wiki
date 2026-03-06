@@ -1,7 +1,7 @@
 ## App Notification System
 - This system can give you alerts about important information or updates regarding the app itself.
 	- You can seperately select if you want to recieve update notifications and or news notifications.
-	- The Mod Mail feed will by default also show update or news notifications. This can be toggled in the settings.
+	- The Mod Mail feed will by default also show update or news notifications. This can be toggled as well.
 
 **It is generally recommended to keep these on as a reminder to update the app.**
 
