@@ -86,7 +86,6 @@ Below you can find information on each feed, their configurations and more detai
 - This feed will notify you of any new ModMail conversations as well as replies to existing conversations.
 	- It will specify who sent the message (user or moderator) and the content of the message.
 	- If a conversation is archived, the message will update to reflect that change.
-	- For simplicity and size reasons, only the latest message in a conversation will be shown in the notification.
 	
 | New Mod Mail Notification | The same notification after a moderator replied |
 | :---: | :---: |
@@ -96,6 +95,7 @@ Below you can find information on each feed, their configurations and more detai
 
 - You can set users which modmail messages will be ignored. 
 	- This can be used to ignore bots that use modmail to perform specific actions.
+- You can also prevent this system from sending notification for Discord-Bridge related news or update notifications
 
 ## Mod Log Feed
 
