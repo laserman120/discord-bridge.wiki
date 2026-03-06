@@ -34,3 +34,81 @@ Private messages are meant for moderator only discord channels, as they can cont
 | Add the total Subreddit Karma of the Author.| This will add the total **Subreddit** Karma of the author to the message, this will be shown as Total: (Karma). **Subreddit Karma is the amount of Karma earned (or lost) in your subreddit** |
 | Add the Subreddit post (link) Karma of the Author.| This will add the **Subreddit** post Karma of the author to the message, this will be shown as P: (Karma). |
 | Add the Subreddit comment Karma of the Author.| This will add the **Subreddit** comment Karma of the author to the message, this will be shown as P: (Karma). |
+
+## Message Translation
+
+The translation system can be used to either adjust or change parts of the message text, or to fully swap out the language.
+
+Any text inside double curly braces—like {{author}}—is a placeholder. The app automatically swaps these out with real data (usernames, counts, etc.) when the message is sent.
+
+- **Don't Translate the Brackets:** Keep {{example}} exactly as written. Changing it to {{beispiel}} will break the link to the data.
+- **Stick to the Defaults:** You can only use placeholders that are already present in the default English config for that specific field. If a field doesn't have {{karma}} by default, it means that data isn't available for that specific area.
+
+Current default values:
+
+    {
+      "label_author": "**Author:** u/{{author}}",
+      "label_age": "**Age:** {{age}}",
+      "label_user_flair": "**User Flair:** {{flair}}",
+      "label_post_flair": "**Post Flair:** {{flair}}",
+      "label_warning": "**Warning:** {{warning}}",
+      "label_crosspost": "**Crosspost From:** [r/{{sub}}]({{url}})",
+      "label_reports": "**Reports:** {{count}} ({{reasons}})",
+      "label_reports_count_only": "**Reports:** {{count}}",
+      "label_removal_reason": "**Removal Reason:** {{reason}}",
+      "label_banned": "⚠️ **(Banned)**",
+      "label_meta_user": "**User:** u/{{user}}",
+      "label_meta_status": "**Status:** {{status}}",
+      "label_meta_id": "**ID:** {{id}}",
+      "meta_separator": " • ",
+      "karma_total": "Total: {{val}}",
+      "karma_post": "P: {{val}}",
+      "karma_comment": "C: {{val}}",
+      "karma_global_header": "**Global Karma:**",
+      "karma_sub_header": "**Subreddit Karma:**",
+      "status_line_with_by": "**Status:** {{status}} • **Action:** {{action}} by {{user}}",
+      "status_line_simple": "**Status:** {{status}} • **Action:** {{action}}",
+      "state_approved": "✅ Approved",
+      "state_removed": "🔴 Removed",
+      "state_spam": "🔴 Removed (Spam)",
+      "state_awaiting_review": "⏳ Awaiting Review",
+      "state_deleted": "🗑️ Deleted",
+      "state_live": "🟢 Live",
+      "state_reported": "⚠️ Reported",
+      "action_approved": "Approved",
+      "action_removed": "Removed",
+      "action_identified_spam": "Identified as Spam",
+      "action_auto_removed": "Auto-Removed",
+      "action_deleted_by_user": "Deleted by User/Reddit",
+      "action_none": "None",
+      "action_awaiting_review": "Awaiting Review",
+      "text_hidden_nsfw": "*[Hidden due to potential NSFW content]*",
+      "text_hidden_spoiler": "*[Hidden due to potential Spoilers]*",
+      "text_comment_by": "Comment by {{author}}",
+      "text_image_post": "_Image post_",
+      "text_no_content": "No content.",
+      "label_permalink_footer": "r/{{sub}} • <t:{{time}}:f>",
+      "text_no_username": "Unknown User",
+      "text_removed_silently_by_reddit_reason": "Item was silently removed or marked as spam by Reddit.",
+      "text_removed_silently_by_reddit": "Reddit Filter",
+      "button_post": "Post",
+      "button_comment": "Comment",
+      "button_author": "Author",
+      "button_arctic_shift": "Author A-S",
+      "button_open_queue": "Open Queue",
+      "button_open_modmail": "Open Modmail",
+      "button_author_modmail": "User Profile",
+      "modmail_new": "New Modmail",
+      "modmail_replied": "Replied",
+      "modmail_archived": "Archived",
+      "modmail_new_reply": "New Reply",
+      "modmail_subject_header": "{{subject}}",
+      "modmail_mod_replied": "Moderator Replied: u/{{user}}",
+      "modmail_user_replied": "User Replied: u/{{user}}",
+      "modmail_no_subject": "(No Subject)",
+      "modlog_title": "Mod Action: {{action}}",
+      "modlog_moderator": "Moderator",
+      "modlog_action": "Action",
+      "modlog_target": "Target",
+      "modlog_target_user": "Target User"
+    }
