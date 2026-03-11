@@ -120,15 +120,35 @@ Below you can find information on each feed, their configurations and more detai
 	- This system is intended as a one look solution to check the mod queue.
 
 - The pingable message can be seperately changed for reports and removals.
+    - These support {{count}} to be used as the current number of items in the queue
 
-- For Example:
-	- If this report below would be approved or removed by a moderator, it would be deleted.
-	- If the author of the post would delete it, it would also be removed from the mod queue feed.
-![Report Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Report.png)
+- You can use the Mod Queue Threshold Alerts to define certain thresholds at which different messages should be used.
 
-- What should i do if a message is not automatically deleted for some reason?
-	- While you can delete them manually, the system will perform a safety check after some time.
-	- If an item is no longer in the mod queue, but the message is still present, it will be deleted.
+Default Configuration:
+
+    {
+        "High_Volume": {
+            "Threshold": 10,
+            "Comparator": ">=",
+            "Message_Removal": "⚠️ **Queue Alert! New Removal:** {{count}} unhandled waiting! @here",
+            "Message_Report": "⚠️ **Report Alert! New Report:** {{count}} unhandled waiting! @here"
+        },
+        "Extreme_Volume": {
+            "Threshold": 20,
+            "Comparator": ">=",
+            "Message_Removal": "🚨 **Extreme Queue Alert! New Removal:** {{count}} unhandled waiting! @here",
+            "Message_Report": "🚨 **Extreme Report Alert! New Report:** {{count}} unhandled waiting! @here"
+        }
+    }
+
+- Comparators available:
+    - ">=" Greater than or equal to
+    - ">"  Strictly greater than
+    - "="  Exactly equal to
+    - "<=" Less than or equal to
+    - "<"  Strictly lesser than
+
+- By default it is recommended to only stick to ">=", you can then easily setup the threshhold at which point it should change the message.
 
 ## Flair Watching Feed
 
