@@ -58,6 +58,7 @@ Below you can find information on each feed, their configurations and more detai
 
 - You can also set moderator removals to ignored. This can be useful if you only want a notification for automatic removals. 
     - This setting will generally mute all removals which are not marked as automatic.
+    - This setting will not skip spam removals, which are typically created from silent removals, you can disable those in the dedicated setting.
 
 - The setting "Custom authors which removals will be ignored" can be used to ignore specific authors.
 		- For example if you use a bot to automatically send messages you can set that bot to be ignored. If a moderator later on removes a comment or post by that bot, it will not create a notification.
