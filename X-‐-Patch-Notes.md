@@ -1,3 +1,49 @@
+- v0.14.16
+  - Refactored codebase
+  - Added Translation setting ( See Wiki for more information on translation )
+  - Added threshold json config to Mod Queue Feed.
+    - This can be used to define different pingable messages when certain thresholds are met.
+    - See the wiki for more information on setup, by default it will change the message to a ping at 10 or more items in queue.
+  - Fixed minor issue with silent removal check.
+  - Minor fixes for unescaped markdown
+  - Improved stability during reddit api downtimes.
+  - Improved Mod Mail handling, now also groups moderator replies.
+    - Implemented a check for modmail message age, it should no longer fetch old messages when they are no longer relevant.
+- v0.14.6
+  - Hotfix: Fixed incorrectly labeled setting to show the default author button in private messages.
+- v0.14.4
+  - Spam Detection
+	- If items are silently removed by reddit they can now be properly shown in the removal stream
+	- This can be toggled off in the removal settings.
+	- A scan only occurs once every 15 minutes.
+  - Ban detection. If a user is banned from reddit (or shadowbanned) this will be shown accordingly in the message
+  - Adjusted message layout. Now grouping up fields to decrease overall size and increase readability.
+	- For example the layout is now grouped up into:
+	  - Author information
+	  - Post/Comment information
+	  - Karma information
+	  - Moderation and status information
+  - Adjusted the way message details are configured. 
+	- All settings are now by default setup so enabled in the settings also correlates to enabled in the notification.
+	- This is to streamline the configuration process and avoid confusion about what is enabled or not.
+  - Added new options for private messages.
+	- You can now show the amount of karma the author has
+	  - This is split up into seperate fields for: Total Karma, Total Subreddit Karma, Post Karma, Subreddit Post Karma, Comment Karma, Subreddit Comment Karma
+	  - Each can be toggled individually
+	- Added the option to show the account age of the author.
+	- Added the option to show the user flair of the author.
+  - Improved ModMail Layout
+	- Added option to show an Arctic Shift user Button on ModMail messages.
+	- Improved handling of ModMail messages sent in quick succession. 
+  - Improved overall formatting by converting reddit formatting styles to discord formatting styles where possible.
+	- This generally improves readability and tries its best to remove incorrect formatting
+  - Improved Crosspost handling:
+	- The system should now be able to detect way more crossposts than previously, even in removed or approved messages.
+  - Fixed issue in which messages would not update if no webhook was provided for the report feed.
+	- Now even if no webhook is provided for the report feed, all related messages will still be updated to reflect the reported state.
+  - Fixed usernames getting incorrect formatting applied when they included two underscores
+	
+
 - v0.0.63
   - Complete rework of the message system, to improve visibility and maintainability.
 	- This should generally also allow more customization as well as more fields.
