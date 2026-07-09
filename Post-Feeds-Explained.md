@@ -83,6 +83,8 @@ Below you can find information on each feed, their configurations and more detai
 
 ![Report Example](https://github.com/laserman120/discord-bridge/blob/main/assets/Example_Report.png)
 
+- You can also set report messages to self delete once handled, other messages for the same item will update their state, but the report itself will be deleted.
+
 ## Mod Mail Feed
 
 - This feed will notify you of any new ModMail conversations as well as replies to existing conversations.
@@ -97,6 +99,9 @@ Below you can find information on each feed, their configurations and more detai
 
 - You can set users which modmail messages will be ignored. 
 	- This can be used to ignore bots that use modmail to perform specific actions.
+
+- It is also possible to enable deletion upon handling. Messages will no longer update once a moderator replies or it becomes archived, instead the message will be deleted.
+
 - You can also prevent this system from sending notification for Discord-Bridge related news or update notifications
 
 ## Mod Log Feed
