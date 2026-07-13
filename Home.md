@@ -5,7 +5,7 @@
 An app to help bridge the gap between reddit and discord. 
 Making at easy to keep track of anything related to your subreddit directly from your discord server.
 
-This wiki will go into detail about each message stream, the configuration and any additonal features.
+This wiki will go into detail about each message stream, the configuration and any additional features.
 
 **It is highly recommended to read through the wiki to gain a general understanding of how the app works before installing it**
 
