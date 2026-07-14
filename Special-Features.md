@@ -20,3 +20,23 @@
 - This App will always try to respect deletions. All information that is lost when a post or comment is deleted will also be removed from any messages linked to that item.
 - Public messages linked to the item will be deleted instead of updated.
 - **Due to discord limitations for how long messages can be updated all messages will be deleted after 13 days**
+
+## Debug Settings
+**These settings are NOT recommended to be used without being instructed to do so!**
+- Pause Discord Bridge
+	- This setting will, if enabled, prevent new events to be processed in any way.
+	- Background tasks will continue to run.
+
+- Send status report to modmail
+	- This will create a debug report.
+	- Once the message is sent it will go on a 10 minute cooldown before sending a new one.
+
+- Wipe the event queue
+	- This will completely wipe the queue system of the app.
+	- Additionally the queue will be halted, similar to "Pause Discord Bridge" as long as this is active.
+	- This process usually takes up to 3 minutes.
+
+- Wipe all messages in Discord
+	- Once enabled it will begin deleting messages from Discord, if it is possible to do so.
+	- Additionally the queue will be halted, similar to "Pause Discord Bridge" as long as this is active.
+	- Depending on the amount of messages this can take 10-30 minutes to complete. (40 messages per minute)
