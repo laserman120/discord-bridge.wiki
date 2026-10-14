@@ -1,3 +1,9 @@
+- 0.15.17
+  - Added an Edited feed
+    - This feed will show recent edits made, if a message is edited several times the old ones will be deleted.
+  - Fixed issue with incorrect URLs to the Authors Profile Page
+  - Updated dependencies
+
 - v0.14.16
   - Refactored codebase
   - Added Translation setting ( See Wiki for more information on translation )
