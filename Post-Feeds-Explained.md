@@ -85,6 +85,13 @@ Below you can find information on each feed, their configurations and more detai
 
 - You can also set report messages to self delete once handled, other messages for the same item will update their state, but the report itself will be deleted.
 
+## Edit Feed
+
+- This feed will notify you of any edits occuring on your subreddit.
+	- Each edit will create a new message.
+	- If there was a previous edit message, the old one will be deleted before a new one is posted.
+	- Similar to other messages sent old messages will be deleted after ~2 weeks.
+
 ## Mod Mail Feed
 
 - This feed will notify you of any new ModMail conversations as well as replies to existing conversations.
