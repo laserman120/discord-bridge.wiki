@@ -39,7 +39,7 @@ Private messages are meant for moderator only discord channels, as they can cont
 
 The translation system can be used to either adjust or change parts of the message text, or to fully swap out the language.
 
-Any text inside double curly braces—like {{author}}—is a placeholder. The app automatically swaps these out with real data (usernames, counts, etc.) when the message is sent.
+Any text inside double curly braces—like {{author}} is a placeholder. The app automatically swaps these out with real data (usernames, counts, etc.) when the message is sent.
 
 - **Don't Translate the Brackets:** Keep {{example}} exactly as written. Changing it to {{beispiel}} will break the link to the data.
 - **Stick to the Defaults:** You can only use placeholders that are already present in the default English config for that specific field. If a field doesn't have {{karma}} by default, it means that data isn't available for that specific area.
